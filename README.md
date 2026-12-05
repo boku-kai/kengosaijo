@@ -42,6 +42,10 @@
 
 本の字を、句読点なしで本のとおりに書き起こしたものです ([shakumon/w048h.txt](shakumon/w048h.txt)・[shakumon/w048i.txt](shakumon/w048i.txt)・[shakumon/w048j.txt](shakumon/w048j.txt)・[shakumon/w048k.txt](shakumon/w048k.txt)・[shakumon/w048l.txt](shakumon/w048l.txt))。# で始まる行は、底本や書き起こし方の説明です。読み違いがあれば issue か pull request で知らせてください。
 
+## 書き下しと現代語訳 (kundoku.json)
+
+本文を段落ごとに分け、原文 (gen)・書き下し (kaki)・現代語訳 (yaku) を並べたものです。墨海で書いたもので、CC0 1.0 です。誤りがあれば issue で知らせてください。
+
 - `meta.json` に、画像ごとの出典・作者・権利・元の画像の URL をまとめています。
 
 ## 権利
